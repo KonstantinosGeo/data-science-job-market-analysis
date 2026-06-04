@@ -1,0 +1,12 @@
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+venv/
+.env
+
+# keep raw data out of git (it's large / licensed) — document it instead
+data/raw/*.csv
+
+# OS
+.DS_Store
